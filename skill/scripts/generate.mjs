@@ -89,7 +89,7 @@ function printSetupHelp() {
   console.error('');
   console.error('  Option C — Atlas Cloud API:');
   console.error('    Set ATLASCLOUD_API_KEY.');
-  console.error('    See: https://www.atlascloud.ai/');
+  console.error('    See: https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=claude-skill-klingai-animation');
   console.error('');
   console.error('Then re-run, optionally with --provider=kling, --provider=higgsfield, or --provider=atlas.');
 }

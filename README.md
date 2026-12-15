@@ -1,6 +1,6 @@
 # Animate Character — Claude Code Skill
 
-Turn any static character image into a lightweight, web-ready sprite sheet animation — powered by [Kling AI](https://klingai.com) directly, through the [Higgsfield CLI](https://github.com/higgsfield-ai/skills), or through [Atlas Cloud](https://www.atlascloud.ai/), and [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
+Turn any static character image into a lightweight, web-ready sprite sheet animation — powered by [Kling AI](https://klingai.com) directly, through the [Higgsfield CLI](https://github.com/higgsfield-ai/skills), or through [Atlas Cloud](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=claude-skill-klingai-animation), and [Claude Code](https://docs.anthropic.com/en/docs/claude-code).
 
 <p align="center">
   <img src="demo/fox-coding-animation.gif" alt="Dev Fox animation demo" width="300">
@@ -379,7 +379,7 @@ The script auto-snaps `--duration` to the nearest valid value for the chosen mod
 
 [MIT](LICENSE) — use at your own risk. No warranty, no guarantees.
 
-Kling AI API usage is subject to [Kling AI's terms](https://klingai.com). Higgsfield CLI usage is subject to [Higgsfield's terms](https://higgsfield.ai). Atlas Cloud usage is subject to [Atlas Cloud's terms](https://www.atlascloud.ai/). API/credit costs are your responsibility.
+Kling AI API usage is subject to [Kling AI's terms](https://klingai.com). Higgsfield CLI usage is subject to [Higgsfield's terms](https://higgsfield.ai). Atlas Cloud usage is subject to [Atlas Cloud's terms](https://www.atlascloud.ai/?utm_source=github&utm_medium=link&utm_campaign=claude-skill-klingai-animation). API/credit costs are your responsibility.
 
 ---
 
